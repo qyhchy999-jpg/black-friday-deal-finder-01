@@ -1,5 +1,9 @@
 # Black Friday deal finder
 
+[![make.fun](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/qyhchy999-jpg/black-friday-deal-finder-01/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/qyhchy999-jpg/black-friday-deal-finder-01/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+
 A static site of real Black Friday and Cyber Monday deals, built for the
 make.fun bounty `black-friday-deal-finder-01` (pot $250, 20 paid places,
 entries close 29 November 2026, 08:42 CST).
